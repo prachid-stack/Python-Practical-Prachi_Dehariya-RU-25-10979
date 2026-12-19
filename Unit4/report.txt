@@ -1,0 +1,5 @@
+Lines: 24
+Words: 192
+Characters: 1367
+Levels: {'INFO': 8, 'WARNING': 8, 'ERROR': 8}
+Top 5 words: [('server', 24), ('timeout', 24), ('retry', 24), ('msg', 24), ('warning', 8)]
