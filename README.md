@@ -1,61 +1,60 @@
-Python Programming Practical Assignment
+Python Practical Assignment
 
-Name: Prince Raj
-Roll No: RU-25-11019
-Programme: B.Tech CSE (AI & ML)
-Semester: 3rd Semester
-Institution: Rungta International Skills University
+- Name: Prachi Dehariya
+- Roll Number: RU-25-10979
+- Section: 3-C
+- Programme: B.Tech CSE (AI & ML)
+- Semester: 3rd Semester
+- Institution: Rungta International Skills University
 
-Overview
-
-This repository contains the practical implementations of the five-unit Python Programming Assignment, covering Python fundamentals, functional programming, object-oriented programming, file handling, numerical computing, data analysis, and visualization.
+Attempted Questions
 
 Unit 1: Python Fundamentals, Control Flow & Text Processing
 
-- Control Flow & Number Theory: Python programming fundamentals, conditional statements, loops, and mathematical problem-solving.
-- Text Forensics: Text analysis, character processing, palindrome detection, reversed words, and password policy auditing.
+Question| Practical Description
+1.1| Number Theory and Python Fundamentals – Mathematical operations, number properties, and logical problem-solving using control flow.
+1.2| Text Forensics – Text analysis, word and character counting, palindrome detection, string manipulation, and password strength evaluation.
 
 Unit 2: Functions, Recursion & Functional Programming
 
-- Functional Programming Toolkit: User-defined functions, recursion, argument handling, variable scope, and functional pipelines using "lambda", "filter()", and "map()".
-- Exception Handling & Auditing: Error handling, custom exceptions, scientific calculations, and operation logging.
+Question| Practical Description
+2.1| Functional Data Pipeline – Functions, recursion, argument handling, and data processing using "lambda", "filter()", and "map()".
+2.3| Scientific Calculator – Mathematical operations using the "math" module, exception handling, custom exceptions, and calculation history logging.
 
 Unit 3: Object-Oriented Programming in Python
 
-- Q3.1: Encapsulated Banking Application ("q3_1_banking_app.py"): Banking system implementing classes, encapsulation, account operations, and transaction management.
-- Q3.2: Inheritance-Based Payroll System ("q3_2_payroll_system.py"): Employee management and payroll processing using inheritance and polymorphism.
+Question| Practical Description
+3.1| Banking Application – Account management using classes, objects, encapsulation, deposits, withdrawals, and fund transfers.
+3.2| Payroll Management System – Employee salary management using inheritance, polymorphism, and different employee categories.
 
 Unit 4: File Handling & Introduction to NumPy
 
-- Q4.1: Log Analyzer & Report Generator ("q4_1_log_analyzer.py"): Log file analysis, automated report generation, and audit logging.
-- NumPy Matrix Operations: Array manipulation, matrix calculations, indexing, slicing, and numerical operations.
+Question| Practical Description
+4.1| Log Analyzer – Processing server logs, extracting information, generating reports, and maintaining audit records.
+4.3| NumPy Matrix Operations – Array creation, reshaping, matrix manipulation, statistical calculations, indexing, slicing, and broadcasting.
 
 Generated Files: "server.log", "report.txt", "audit.txt"
 
-Unit 5: Data Manipulation & Visualization using Pandas & Matplotlib
+Unit 5: Data Manipulation & Visualization
 
-- Sales Data Cleaning & Analysis: Data preprocessing, cleaning, aggregation, and statistical analysis using Pandas.
-- Analytics Dashboard: Business data visualization and analytical reporting using Matplotlib.
+Question| Practical Description
+5.1| Sales Data Analysis – Data cleaning, preprocessing, indexing, grouping, aggregation, and statistical analysis using Pandas.
+5.3| Analytics Dashboard – Business data visualization using Matplotlib, including a multi-chart dashboard.
 
 Generated Output: "dashboard.png"
 
 Technologies Used
 
-- Python 3
-- NumPy
-- Pandas
-- Matplotlib
-- Visual Studio Code
-- Git & GitHub
+- Python 3: Core programming and implementation.
+- NumPy: Numerical computing and matrix operations.
+- Pandas: Data cleaning, manipulation, and analysis.
+- Matplotlib: Data visualization and dashboard creation.
+- Git & GitHub: Version control and project hosting.
 
-Installation & Execution
+Project Highlights
 
-Install required dependencies:
-
-py -m pip install numpy pandas matplotlib
-
-Run individual programs:
-
-py .\Unit3\q3_1_banking_app.py
-
-Replace the file path with the required program to execute other practicals.
+- Practical implementation of all five Python units.
+- Real-world applications of object-oriented programming.
+- Automated file processing and report generation.
+- Numerical analysis and data manipulation.
+- Business analytics and graphical visualization.
