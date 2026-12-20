@@ -1,21 +1,61 @@
-# Python Practical Assignment — Prachi Dehariya (RU-25-10979)
+Python Programming Practical Assignment
 
-Public GitHub repository for the 5-unit Python practical assignment (**B.Tech CSE — AI & ML**, Rungta International Skills University, 3rd Semester).
+Name: Prince Raj
+Roll No: RU-25-11019
+Programme: B.Tech CSE (AI & ML)
+Semester: 3rd Semester
+Institution: Rungta International Skills University
 
-## Overview
-Covers core Python fundamentals, functional programming, exception handling, object-oriented design, file/log processing, numerical computing with NumPy, data cleaning/aggregation with Pandas, and visualization with Matplotlib.
+Overview
 
-## Repository Structure & Outputs
-- `Unit_1/` & `Unit2/`: Control flow, number theory, text forensics, recursion, functional pipelines, and exception auditing.
-- `Unit3/`: Encapsulated banking application (`q3_1_banking_app.py`) and inheritance-based payroll system (`q3_2_payroll_system.py`).
-- `Unit4/`: Log analyzer and NumPy matrix operations, along with generated outputs (`server.log`, `report.txt`, `audit.txt`).
-- `Unit5/`: Sales data cleaning/aggregation and analytics dashboard (`dashboard.png`).
+This repository contains the practical implementations of the five-unit Python Programming Assignment, covering Python fundamentals, functional programming, object-oriented programming, file handling, numerical computing, data analysis, and visualization.
 
-## How to Run (VS Code / Windows)
-- Run individual scripts using `py <path/to/file.py>` (for example, `py .\Unit4\q4_1_log_analyzer.py`).
-- Dependencies used for Units 4–5: `numpy`, `pandas`, and `matplotlib`.
+Unit 1: Python Fundamentals, Control Flow & Text Processing
 
-## Submission Details
-- **Student:** Prachi Dehariya
-- **Roll Number:** RU-25-10979
-- **Submission Mode:** GitHub Repository Link via Google Form
+- Control Flow & Number Theory: Python programming fundamentals, conditional statements, loops, and mathematical problem-solving.
+- Text Forensics: Text analysis, character processing, palindrome detection, reversed words, and password policy auditing.
+
+Unit 2: Functions, Recursion & Functional Programming
+
+- Functional Programming Toolkit: User-defined functions, recursion, argument handling, variable scope, and functional pipelines using "lambda", "filter()", and "map()".
+- Exception Handling & Auditing: Error handling, custom exceptions, scientific calculations, and operation logging.
+
+Unit 3: Object-Oriented Programming in Python
+
+- Q3.1: Encapsulated Banking Application ("q3_1_banking_app.py"): Banking system implementing classes, encapsulation, account operations, and transaction management.
+- Q3.2: Inheritance-Based Payroll System ("q3_2_payroll_system.py"): Employee management and payroll processing using inheritance and polymorphism.
+
+Unit 4: File Handling & Introduction to NumPy
+
+- Q4.1: Log Analyzer & Report Generator ("q4_1_log_analyzer.py"): Log file analysis, automated report generation, and audit logging.
+- NumPy Matrix Operations: Array manipulation, matrix calculations, indexing, slicing, and numerical operations.
+
+Generated Files: "server.log", "report.txt", "audit.txt"
+
+Unit 5: Data Manipulation & Visualization using Pandas & Matplotlib
+
+- Sales Data Cleaning & Analysis: Data preprocessing, cleaning, aggregation, and statistical analysis using Pandas.
+- Analytics Dashboard: Business data visualization and analytical reporting using Matplotlib.
+
+Generated Output: "dashboard.png"
+
+Technologies Used
+
+- Python 3
+- NumPy
+- Pandas
+- Matplotlib
+- Visual Studio Code
+- Git & GitHub
+
+Installation & Execution
+
+Install required dependencies:
+
+py -m pip install numpy pandas matplotlib
+
+Run individual programs:
+
+py .\Unit3\q3_1_banking_app.py
+
+Replace the file path with the required program to execute other practicals.
